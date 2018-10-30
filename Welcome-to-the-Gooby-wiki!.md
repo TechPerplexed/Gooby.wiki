@@ -1,4 +1,3 @@
-Welcome to the Gooby wiki!
 This Wiki is work-in-progress - Please be patient and remember the good mood :-) 
 
 ---
