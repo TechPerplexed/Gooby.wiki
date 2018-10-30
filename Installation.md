@@ -1,4 +1,4 @@
-Run with this command:
+Run this command:
 
 `sudo wget http://bit.ly/GetGooby -O /tmp/install.sh && sudo bash /tmp/install.sh`
 
