@@ -2,7 +2,7 @@
 
 Gooby is a great tool for building your own infinite, cloud-hosted and fully automated Plex media server. Through the simple install process and command line menu you can easily install applications of your choosing.
 
-There are however some settings that you need to apply manually to ensure that applications can properly communicate with each other and overall function as intended. This is the purpose of this Wiki.
+There are however some settings you would need to apply manually to ensure that applications can properly communicate with each other and overall function as intended. This is the purpose of this Wiki.
 
 _Please remember that each application has a hundreds of settings you can tweak to your liking. In this Wiki we only focus on the settings that makes or breaks the setup. For all other settings we refer to the official documentation of the specific application._
 
