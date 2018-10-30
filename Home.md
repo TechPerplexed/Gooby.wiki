@@ -11,3 +11,4 @@ Let's get started
 ### Applications
 
 * [Deluge](https://github.com/TechPerplexed/Gooby/wiki/Deluge)
+* [Sonarr/Radarr](https://github.com/TechPerplexed/Gooby/wiki/Sonarr-Radarr)
