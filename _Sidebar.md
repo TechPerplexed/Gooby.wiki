@@ -1,4 +1,5 @@
 ## Get started
+* [Home](https://github.com/TechPerplexed/Gooby/wiki)
 * [Installation](https://github.com/TechPerplexed/Gooby/wiki/Installation)
 
 ## Set-up Applications
