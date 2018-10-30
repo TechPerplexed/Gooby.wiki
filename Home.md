@@ -12,4 +12,4 @@ NOTE: _Please remember that each application has a hundreds of settings you can 
 
 * [Plex](https://github.com/TechPerplexed/Gooby/wiki/Plex)
 * [Deluge](https://github.com/TechPerplexed/Gooby/wiki/Deluge)
-* [Sonarr/Radarr](https://github.com/TechPerplexed/Gooby/wiki/Sonarr-Radarr)
+* [Sonarr and Radarr](https://github.com/TechPerplexed/Gooby/wiki/Sonarr-Radarr)
