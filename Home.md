@@ -7,3 +7,7 @@ There are however some settings that you would need to apply manually to ensure 
 Please remember that each application has a hundreds of settings you can tweak to your liking and that we in this Wiki only focus on the settings that makes or breaks the setup. For all other non-essential settings we refer to the official documentation of the specific application.
 
 Let's get started
+
+### Applications
+
+* [Deluge](https://github.com/TechPerplexed/Gooby/wiki/Deluge)
