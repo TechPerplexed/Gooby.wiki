@@ -1,4 +1,4 @@
-## Connecting OMBI to Plex
+## Connecting to Plex
 Go to Settings -> Media Server -> Plex
 
 If you logged in with you Plex credentials you should be able to "Load Servers" after filling in "Username and Password" - Plex user and password that is.
@@ -15,7 +15,7 @@ However, you need to adjust the connection setting to enable OMBI to communicate
 
 The rest should be simple. Load the libraries and "Submit" to save the server connection
 
-## Connecting OMBI to Sonarr
+## Connecting to Sonarr
 Go to Settings -> TV -> Sonarr
 
 * **Enable**: Check to enable 
@@ -27,7 +27,7 @@ Go to Settings -> TV -> Sonarr
 
 That's it. Now you can connect and grab the rest of the settings such as Quality profiles, Root folder etc.
 
-## Connecting OMBI to Radarr
+## Connecting to Radarr
 Go to Settings -> Movies -> Radarr
 
 * **Enable**: Check to enable 
