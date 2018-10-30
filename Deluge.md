@@ -18,6 +18,6 @@ Go to “Extractor” tab and make sure the folder in “Extract to:” is set t
 
 Hit “Apply” button to save the setting.
 
-All done, Deluge is not ready :-)
+All done, Deluge is now ready :-)
 
 
