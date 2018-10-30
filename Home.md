@@ -10,6 +10,6 @@ NOTE: _Please remember that each application has a hundreds of settings you can 
 
 ## Setting up applications
 
-* [Plex](https://github.com/TechPerplexed/Gooby/wiki/Plex)
-* [Deluge](https://github.com/TechPerplexed/Gooby/wiki/Deluge)
-* [Sonarr and Radarr](https://github.com/TechPerplexed/Gooby/wiki/Sonarr-Radarr)
+1. [Plex](https://github.com/TechPerplexed/Gooby/wiki/Plex)
+2. [Deluge](https://github.com/TechPerplexed/Gooby/wiki/Deluge)
+3. [Sonarr and Radarr](https://github.com/TechPerplexed/Gooby/wiki/Sonarr-Radarr)
