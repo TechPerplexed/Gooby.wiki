@@ -1,5 +1,5 @@
 ### Get started
-* Installation
+* [Installation](https://github.com/TechPerplexed/Gooby/wiki/Installation)
 
 ### Set-up Applications
 * [Plex](https://github.com/TechPerplexed/Gooby/wiki/Plex)
