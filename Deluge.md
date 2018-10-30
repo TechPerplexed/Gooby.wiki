@@ -1,8 +1,3 @@
-# Logging in for the first time
-After installing Deluge you can access the web interface at `https://deluge.your-domain.com`. When you access the address you will be asked to enter a password. If you have not previously changed the password, Deluge uses the standard password: “**deluge**”.
-
-Right after logging in you will be asked to changes the password which is **highly recommended**.  Remember to click the “Change” button right below Confirm Password field before you click “Close/Apply/Ok” Otherwise your new password will not be saved.
-
 # Application sittings
 You would need to confirm or apply the following changes to Deluge to ensure it work properly.
 
