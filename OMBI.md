@@ -18,3 +18,23 @@ The rest should be simple. Load the libraries and "Submit" to save the server co
 ### Connecting OMBI to Sonarr
 Go to Settings -> TV -> Sonarr
 
+* **Enable**: Tick to enable 
+* **Sonarr Hostname or IP**: sonarr
+* **Port**: 8989
+* **Sonarr API Key**: Copy this from Sonarr (https://sonarr.your-domain.com) -> Settings -> General -> API Key
+* **SSL**: Leave unticked
+* **Sonarr Base Url**: Leave empty
+
+That's it. Now you can connect and grab the rest of the settings such as Quality profiles, Root folder etc.
+
+### Connecting OMBI to Radarr
+Go to Settings -> Movies -> Radarr
+
+* **Enable**: Tick to enable 
+* **Radarr Hostname or IP**: radarr
+* **Port**: 7878
+* **Radarr API Key**: Copy this from Radarr (https://radarr.your-domain.com) -> Settings -> General -> API Key
+* **SSL**: Leave unticked
+* **Radarr Base Url**: Leave empty
+
+That's it. Now you can connect and grab the rest of the settings such as Quality profiles, Root folder etc.
