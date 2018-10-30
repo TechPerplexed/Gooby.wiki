@@ -7,7 +7,7 @@ Let's get started
 NOTE: _Please remember that each application has a hundreds of settings you can tweak to your liking. In this Wiki we only focus on the settings that makes or breaks the setup. For all other settings we refer to the official documentation of the specific application._
 
 ## Set-up applications
-Make sure you go through ALL these pages
+Make sure you go through the set-up if you use the app.
 
 1. [Plex](https://github.com/TechPerplexed/Gooby/wiki/Plex)
 2. [Deluge](https://github.com/TechPerplexed/Gooby/wiki/Deluge)
