@@ -14,6 +14,3 @@ From: `https://jackett.your-domain.com`/api/v2.0/indexers/torrentleech/results/p
 To: `http://jackett:9117`/api/v2.0/indexers/torrentleech/results/torznab/
 
 In this example the indexer is TorrentLeech and it would be different depending on the indexer you add.
-
-
-All done, Sonarr/Radarr is now ready :-)
