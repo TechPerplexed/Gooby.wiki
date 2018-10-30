@@ -12,3 +12,9 @@ However, you need to adjust the connection setting to enable OMBI to communicate
 * **Plex Authorization Token**: To ensure you got the right token please follow this Plex Support guide: [Finding an authentication token](https://support.plex.tv/articles/204059436-finding-an-authentication-token-x-plex-token/)
 * **Machine Identifier**: Go to your Plex web interface (https://plex.your-domain.com) and click Settings. In your browser URL you will be able to see the string like:
 `/index.html#!/settings/server/r1mtgqwjhhqltlz1bsmbkenlmux16ehLbtteldqv/`. In this example the Machine identifier is: `r1mtgqwjhhqltlz1bsmbkenlmux16ehLbtteldqv`
+
+The rest should be simple. Load the libraries and "Submit" to save the server connection
+
+### Connecting OMBI to Sonarr
+Go to Settings -> TV -> Sonarr
+
