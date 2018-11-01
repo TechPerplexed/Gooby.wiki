@@ -21,7 +21,7 @@ You also want to change the port #, because otherwise the two containers would f
 
 The only instance of "radarr" you do **not** want to change is the image itself (this line: `image: lsiodev/radarr`) because `lsiodev/radarr` is the official name provided by the creators of Radarr. As far as I know there is no radarr4k image!
 
-Lastly, you will need to forward the newly created port 7879 port Radarr requires which is 7878. This can be done by adding two lines:
+Lastly, you will need to forward the newly created port 7879 to the port Radarr requires, which is 7878. This can be done by adding two lines:
 
 `    ports:`
 and
