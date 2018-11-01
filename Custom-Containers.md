@@ -26,6 +26,7 @@ The only instance of "radarr" you do **not** want to change is the image itself 
 Lastly, you will need to forward the newly created port 7879 port Radarr requires which is 7878. This can be done by adding two lines:
 
 `    ports:`
+
       `- 7879:7878`
 
 Thus:
