@@ -7,3 +7,6 @@
 * [Deluge](https://github.com/TechPerplexed/Gooby/wiki/Deluge)
 * [Sonarr and Radarr](https://github.com/TechPerplexed/Gooby/wiki/Sonarr-and-Radarr)
 * [OMBI](https://github.com/TechPerplexed/Gooby/wiki/OMBI)
+
+## Advanced
+* [Custom Containers](https://github.com/TechPerplexed/Gooby/wiki/Custom-Containers)
