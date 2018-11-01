@@ -15,11 +15,9 @@ Here are the change you need to make:
 
 ![Radarr4K adaptations](https://1.bp.blogspot.com/-kvMMRX_Z_XI/W9tMmyIwswI/AAAAAAAIHSQ/4QGzV8UvO88ULchJWO93L6RR4XZjSLTKQCLcBGAs/s1600/Screenshot%2B2018-10-31%2B09.28.54.png)
 
-You want to change basically every instance where it mentions radarr to radarr4k - so that Docker knows this is a separate container.
+You want to change basically every instance where it mentions radarr/Radarr to radarr4k/Radarr4K - so that Docker knows this is a separate container.
 
 You also want to change the port #, because otherwise the two containers would fight over the one port. Any unused port is fine, so let's just take the original 7878 and change one digit: 7879.
-
-Lastly you want to change the location of the database from Radarr to Radarr4K, so that they can each live side by side.
 
 The only instance of "radarr" you do **not** want to change is the image itself (this line: `image: lsiodev/radarr`) because `lsiodev/radarr` is the official name provided by the creators of Radarr. As far as I know there is no radarr4k image!
 
