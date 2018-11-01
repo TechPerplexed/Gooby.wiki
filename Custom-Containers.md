@@ -11,7 +11,7 @@ Let's start with an easy one - Radarr. I have had requests for a second version 
 Fortunately, there already is a component for Radarr available to study and adapt:
 https://github.com/TechPerplexed/Gooby/blob/master/scripts/components/50-radarr.yaml
 
-Here are the change you need to make:
+Here are the changes you need to make:
 
 ![Radarr4K adaptations](https://1.bp.blogspot.com/-kvMMRX_Z_XI/W9tMmyIwswI/AAAAAAAIHSQ/4QGzV8UvO88ULchJWO93L6RR4XZjSLTKQCLcBGAs/s1600/Screenshot%2B2018-10-31%2B09.28.54.png)
 
