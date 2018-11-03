@@ -74,7 +74,7 @@ Custom ssl certificate path should point to
 
 And enter your Certificate password.
 
-Make sure Secure connection mode is set to "Required for all remove connections."
+Make sure Secure connection mode is set to "Required for all remote connections."
 
 ![Emby](https://2.bp.blogspot.com/-YlOq9KtTVCw/W9z7REbRchI/AAAAAAAIHTs/M0LUR9CBB5UPucIYC_kCUfckOWXQQ2ahgCLcBGAs/s1600/Screenshot%2B2018-11-02%2B18.34.13.png)
 
