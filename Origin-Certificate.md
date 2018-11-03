@@ -34,15 +34,12 @@ You will be asked for a password, enter a password that you can remember 😸
 
 You now have a file named "origin.pfx" in your home folder.
 
-Next, copy this file to your Plex or Emby installation:
-
-`cp origin.pfx /var/local/Gooby/Plex`
-or
-`cp origin.pfx /var/local/Gooby/Emby`
-
-Lastly, you will need to tell Plex and/or Emby that you now have a custom certificate
+Lastly, you will need to tell Plex and/or Emby that you now have a custom certificate.
 
 ## Configuring Plex
+
+Copy the file you just to your Plex installation:
+`cp origin.pfx /var/local/Gooby/Plex`
 
 Go to your network settings and click advanced.
 
@@ -59,12 +56,13 @@ Congratulations, Plex is now fully certified!
 
 ## Configuring Emby
 
-Under the Advanced Settings in Emby, scroll down to Public Port Number and set it to
+Copy the file you just to your Plex installation:
+`cp origin.pfx /var/local/Gooby/Plex`
 
+Under the Advanced Settings in Emby, scroll down to Public Port Number and set it to
 `80`
 
 Public https port number should be
-
 `2096`
 
 Type your emby.yourdomain in External domain,
