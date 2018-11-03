@@ -56,7 +56,7 @@ Congratulations, Plex is now fully certified!
 
 ## Configuring Emby
 
-Copy the file you just created to your Plex installation:
+Copy the file you just created to your Emby installation:
 `cp origin.pfx /var/local/Gooby/Plex`
 
 Under the Advanced Settings in Emby, scroll down to Public Port Number and set it to
