@@ -43,7 +43,7 @@ Lastly, you will need to tell Plex and/or Emby that you now have a custom certif
 Copy the file you just created to your Plex installation:
 `cp origin.pfx /var/local/Gooby/Plex`
 
-Go to your network settings and click advanced.
+In the Plex app, go to your network settings and click advanced.
 
 Under "Custom certificate location" enter
 `/config/origin.pfx`
