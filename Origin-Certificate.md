@@ -18,7 +18,7 @@ Leave all settings the default and click Next:
 
 ## Creating the certificate in PuTTY
 
-Copy the complete content of Origin Certificate and paste this into a file in PuTTY that you name "cert.pem"
+Copy the complete content of the Origin Certificate field and paste this into a file in PuTTY that you name "cert.pem"
 
 `nano cert.pem`
 
@@ -40,7 +40,7 @@ Lastly, you will need to tell Plex and/or Emby that you now have a custom certif
 
 ## Configuring Plex
 
-Copy the file you just create to your Plex installation:
+Copy the file you just created to your Plex installation:
 `cp origin.pfx /var/local/Gooby/Plex`
 
 Go to your network settings and click advanced.
@@ -78,4 +78,5 @@ Make sure Secure connection mode is set to "Required for all remove connections.
 
 ![Emby](https://2.bp.blogspot.com/-YlOq9KtTVCw/W9z7REbRchI/AAAAAAAIHTs/M0LUR9CBB5UPucIYC_kCUfckOWXQQ2ahgCLcBGAs/s1600/Screenshot%2B2018-11-02%2B18.34.13.png)
 
-Emby too is now fully secured!
+If you wish, you can delete the three files in your home folder:
+`rm cert.pem`, `rm private.key` and `rm origin.pfx`.
