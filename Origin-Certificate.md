@@ -22,6 +22,8 @@ Copy the complete content of Origin Certificate and paste this into a file in Pu
 
 `nano cert.pem`
 
+Save this file by typing Ctrl-O, Enter, Ctrl-X.
+
 Do the same with the private key, copy the content and paste this in PuTTY in a file named "private.key".
 
 `nano private.key`
