@@ -2,7 +2,7 @@ For optimum security and application safety, you might consider creating an Orig
 
 ## CloudFlare
 
-I can't recommend CloudFlare enough, which is a free service to enhance your website. [Enabling CloudFlare](https://www.techperplexed.ga/2018/01/part-1-enabling-cloudflare.html) how to set up CloudFlare for your domain. Make sure you follow the steps on part 1 of that tutorial before proceeding with your certificate.
+I can't recommend CloudFlare enough, which is a free service to enhance your website. Read the tutorial [Enabling CloudFlare](https://www.techperplexed.ga/2018/01/part-1-enabling-cloudflare.html) which will show how to set up CloudFlare for your domain. Make sure you follow the steps on part 1 of that tutorial before proceeding with your certificate.
 
 First, head over the crypto tab:
 
