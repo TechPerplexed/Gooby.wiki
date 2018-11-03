@@ -28,7 +28,7 @@ Do the same with the private key, copy the content and paste this in PuTTY in a 
 
 `nano private.key`
 
-Create your certificate by typing:
+Save this file as well. Then create your certificate by typing:
 
 `openssl pkcs12 -inkey private.key -in cert.pem -export -out origin.pfx`
 
