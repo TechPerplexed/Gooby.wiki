@@ -52,7 +52,7 @@ The next step is very important as well, you will need to open the following fil
 
 `sudo nano /etc/fuse.conf`
 
-And make sure you uncomment the “user_allow_other” command (remove the # before the line). It will look like this:
+Make sure you uncomment the “user_allow_other” command (remove the # before the line). It will look like this:
 
 ![Uncomment](https://3.bp.blogspot.com/-3NlnOxR5Nw0/W95FPqj6fPI/AAAAAAAIHT4/G5xPvH-slL0MNMNbiqxmfs7pEb28OBe8QCLcBGAs/s1600/Screenshot%2B2018-11-03%2B16.07.18.png)
 
