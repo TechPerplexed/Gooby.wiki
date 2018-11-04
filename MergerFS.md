@@ -38,6 +38,8 @@ And change the User=$USER and Group=$USER to
 `User=yourname` and `Group=yourname`
 where "yourname" is your username for your VPS.
 
+![Service](https://4.bp.blogspot.com/-ALW7M_yz1aM/W95FPpRUjDI/AAAAAAAIHT8/Oay8fuygA8UwmsNra4U18_EAAlrl53zWQCLcBGAs/s1600/Screenshot%2B2018-11-03%2B15.59.48.png)
+
 Save this file by typing Ctrl-O, Enter and Ctrl-X to exit.
 
 Do the same with the MergerFS service:
@@ -53,6 +55,8 @@ The next step is very important as well, you will need to open the following fil
 `sudo nano /etc/fuse.conf`
 
 And make sure you uncomment the “user_allow_other” command. It will look like this:
+
+![Uncomment](https://3.bp.blogspot.com/-3NlnOxR5Nw0/W95FPqj6fPI/AAAAAAAIHT4/G5xPvH-slL0MNMNbiqxmfs7pEb28OBe8QCLcBGAs/s1600/Screenshot%2B2018-11-03%2B16.07.18.png)
 
 Save this file as well.
 
