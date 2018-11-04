@@ -1,6 +1,6 @@
 For regular use, the standard Rclone mount is probably more than efficient.
 
-However if you find that you run into a lot of Google API bans, or if you crave a faster experience, you might consider switching to MergerFS.
+However if you find that you run into a lot of Google API bans, or if you crave a faster experience, you might consider switching to [MergerFS](https://github.com/trapexit/mergerfs).
 
 ## Installing MergerFS
 
