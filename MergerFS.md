@@ -4,19 +4,17 @@ However if you find that you run into a lot of Google API bans, or if you crave 
 
 ## Installing MergerFS
 
-Make sure your Gooby installation is up to date before you try this!
-
 On Ubuntu 18.04, MergerFS is more than likely installed already. If not, you can install it by typing
 
 `sudo apt-get -y install mergerfs`
 
-On Ubuntu 16.04, you will need to install MergerFS by typing the following:
+On older versions, such as Ubuntu 16.04, you will need to install MergerFS by typing the following:
 
 `sudo wget https://github.com/trapexit/mergerfs/releases/download/2.24.2/mergerfs_2.24.2.ubuntu-xenial_amd64.deb -O /tmp/mergerfs.deb && sudo dpkg -i /tmp/mergerfs.deb`
 
 ## Stopping Services
 
-To prevent problems (such as Plex suddenly deleting all your content because the mount is not there), I recommend you stop all containers. 
+To prevent problems (such as Plex suddenly deleting all your content because the mount is not there), I recommend you stop all containers first.
 
 `docker stop $(docker ps -a -q)`
 
@@ -30,11 +28,11 @@ Copy the MergerFS and alternative Rclone service to the right location:
 
 `sudo rsync -a /opt/Gooby/scripts/rclonefs.service /etc/systemd/system/rclonefs.service && sudo rsync -a /opt/Gooby/scripts/mergerfs.service /etc/systemd/system/mergerfs.service`
 
-Before you activate them, you will need to open the file:
+Before you activate them, you will need to open those files:
 
 `sudo nano /etc/systemd/system/rclonefs.service`
 
-And change the User=$USER and Group=$USER to 
+Change the User=$USER and Group=$USER to 
 `User=yourname` and `Group=yourname`
 where "yourname" is your username for your VPS.
 
@@ -46,7 +44,7 @@ Do the same with the MergerFS service:
 
 `sudo nano /etc/systemd/system/mergerfs.service`
 
-Make sure the folders exist and that your user has the correct privilges for them:
+Make sure the folders exist and that your user has the correct privileges for them:
 
 `sudo mkdir -p /media/Google && sudo mkdir -p /mnt/rclone && sudo mkdir -p /mnt/upload && sudo chown -R $USER:$USER /media && sudo chown -R $USER:$USER /mnt`
 
@@ -54,7 +52,7 @@ The next step is very important as well, you will need to open the following fil
 
 `sudo nano /etc/fuse.conf`
 
-And make sure you uncomment the “user_allow_other” command. It will look like this:
+And make sure you uncomment the “user_allow_other” command (remove the # before the line). It will look like this:
 
 ![Uncomment](https://3.bp.blogspot.com/-3NlnOxR5Nw0/W95FPqj6fPI/AAAAAAAIHT4/G5xPvH-slL0MNMNbiqxmfs7pEb28OBe8QCLcBGAs/s1600/Screenshot%2B2018-11-03%2B16.07.18.png)
 
@@ -62,27 +60,33 @@ Save this file as well.
 
 ## Starting services
 
-You can start your services by typing:
+You can start Rclone by typing:
 
-`sudo systemctl enable rclonefs.service && sudo systemctl enable mergerfs.service && sudo systemctl daemon-reload && sudo systemctl start rclonefs.service && sudo systemctl start mergerfs.service`
+`sudo systemctl enable rclonefs.service && sudo systemctl daemon-reload && sudo systemctl start rclonefs.service`
+
+Then start MergerFS:
+
+`sudo systemctl enable mergerfs.service && sudo systemctl daemon-reload sudo systemctl start mergerfs.service`
 
 Check if your drive is properly mounted:
 
 `ls /media/Google`
 
+If you don't see your Gdrive files here, retrace your steps... something went wrong!
+
 ## Creating cron job
 
-Type the following to add the sync cron job:
+Type the following to add the syncmount cron job:
 
 `(crontab -l 2>/dev/null; echo "0,15,30,45 * * * * /opt/Gooby/scripts/cron/syncmount.sh > /dev/null 2>&1") | crontab -`
 
-Make sure you ONLY use this command ONCE - or else you will end up with multiple identical lines!
+Make sure you ONLY use this command ONCE - or else you will end up with multiple identical lines (and problems)!
 
 If you want to edit your cron job, type `crontab -e` to correct any mistakes in there.
 
 ## Move download location
 
-Last of all, you will need to move the Downloads location to the new location:
+Last of all, you will need to move the Downloads location to the new location and create a virtual link in your home folder:
 
 `mv $HOME/Downloads/ /mnt/upload/Downloads/ && ln -s /mnt/upload/Downloads ~/Downloads`
 
