@@ -90,7 +90,7 @@ Last of all, you will need to move the Downloads location to the new location an
 
 `mv $HOME/Downloads/ /mnt/upload/Downloads/ && ln -s /mnt/upload/Downloads ~/Downloads`
 
-## Run a System Clean
+## Bringing up your system
 
 Now that everything is in place and working (hopefully), you can start Gooby and run a system refresh from the menu (option E - choice C)
 
