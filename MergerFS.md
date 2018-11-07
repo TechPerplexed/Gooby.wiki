@@ -66,7 +66,7 @@ You can start Rclone by typing:
 
 Then start MergerFS:
 
-`sudo systemctl enable mergerfs.service && sudo systemctl daemon-reload sudo systemctl start mergerfs.service`
+`sudo systemctl enable mergerfs.service && sudo systemctl daemon-reload && sudo systemctl start mergerfs.service`
 
 Check if your drive is properly mounted:
 
