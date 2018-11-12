@@ -9,10 +9,15 @@ This one single file is made up with several components, each of which represent
 Gooby offers a number of containers for self installation (they are not provided in the menu). If you see one that you need, simply copy the file into your components folder, e.g.
 
 Lidarr:
+
 `sudo rsync -a /opt/Gooby/scripts/components/54-lidarr.yaml /var/local/Gooby/Docker/components`
+
 SABnzbd:
+
 `sudo rsync -a /opt/Gooby/scripts/components/33-sabnzbd.yaml.yaml /var/local/Gooby/Docker/components`
+
 Radarr4k:
+
 `sudo rsync -a /opt/Gooby/scripts/components/51-radarr4k.yaml /var/local/Gooby/Docker/components`
 
 # How to create new containers
