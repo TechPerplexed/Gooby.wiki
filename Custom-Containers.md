@@ -4,11 +4,26 @@ You will be surprised to learn that the heart of your entire installation consis
 
 This one single file is made up with several components, each of which represents a container. You can find these components here: https://github.com/TechPerplexed/Gooby/tree/master/scripts/components
 
+# Ready made containers
+
+Gooby offers a number of containers for self installation (they are not provided in the menu). If you see one that you need, simply copy the file into your components folder, e.g.
+
+Lidarr:
+`sudo rsync -a /opt/Gooby/scripts/components/54-lidarr.yaml /var/local/Gooby/Docker/components`
+SABnzbd:
+`sudo rsync -a /opt/Gooby/scripts/components/33-sabnzbd.yaml.yaml /var/local/Gooby/Docker/components`
+Radarr4k:
+`sudo rsync -a /opt/Gooby/scripts/components/51-radarr4k.yaml /var/local/Gooby/Docker/components`
+
+# How to create new containers
+
+You can in fact add any container you want, provided the developers offers a Docker solution. Here is a brief tutorial of how you can add your own.
+
 ## Radarr 4K
 
-Let's start with an easy one - Radarr. I have had requests for a second version of Radarr to create a separate library for 4K movies. Rather than adding that to Gooby, I will explain how you can add it yourself.
+Let's start with an easy one - Radarr. I have had requests for a second version of Radarr to create a separate library for 4K movies. Although the container has been added an you can simply copy it using the method above, here is what thought process is involved in creating a custom container.
 
-Fortunately, there already is a component for Radarr available to study and adapt:
+Pick an existing component to study and adapt. Fortunately, there already is a component for Radarr available:
 https://github.com/TechPerplexed/Gooby/blob/master/scripts/components/50-radarr.yaml
 
 Here are the changes you need to make:
@@ -36,7 +51,7 @@ Here is a link to the complete file for you to study (or copy, if you wish): htt
 Now, that you have your finished Radarr4K version, you need to drop (or create) this file in the components folder of your Gooby installation:
 `nano /var/local/Gooby/Docker/components/51-radarr4k.yaml` (or any editor you wish to use).
 
-When the file is created, start up Gooby and run a System Cleanup from the menu (option E - choice C). Voila... your new container has been created and ready to use!
+When the file is created, start Gooby and run a System Cleanup from the menu (option E - choice C). Voila... your new container has been created and ready to use!
 
 You can reach your new application through radarr4k.yourdomain (remember to set the A record with your registrar!)
 
