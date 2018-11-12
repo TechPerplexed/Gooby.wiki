@@ -2,7 +2,7 @@
 * [Home](https://github.com/TechPerplexed/Gooby/wiki)
 * [Installation](https://github.com/TechPerplexed/Gooby/wiki/Installation)
 
-## Setting up applications
+## Setting up apps
 * [Plex](https://github.com/TechPerplexed/Gooby/wiki/Plex)
 * [Deluge](https://github.com/TechPerplexed/Gooby/wiki/Deluge)
 * [Sonarr and Radarr](https://github.com/TechPerplexed/Gooby/wiki/Sonarr-and-Radarr)
