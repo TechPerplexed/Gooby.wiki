@@ -1,1 +1,0 @@
-This Wiki page is being deprecated - stay tuned for native MergerFS support!
