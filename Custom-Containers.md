@@ -10,15 +10,15 @@ Gooby offers a number of containers for self installation (they are not provided
 
 Lidarr:
 
-`sudo rsync -a /opt/Gooby/scripts/components/54-lidarr.yaml /var/local/Gooby/Docker/components`
+`rsync -a /opt/Gooby/scripts/components/54-lidarr.yaml /var/local/Gooby/Docker/components`
 
 SABnzbd:
 
-`sudo rsync -a /opt/Gooby/scripts/components/33-sabnzbd.yaml.yaml /var/local/Gooby/Docker/components`
+`rsync -a /opt/Gooby/scripts/components/33-sabnzbd.yaml /var/local/Gooby/Docker/components`
 
 Radarr4k:
 
-`sudo rsync -a /opt/Gooby/scripts/components/51-radarr4k.yaml /var/local/Gooby/Docker/components`
+`rsync -a /opt/Gooby/scripts/components/51-radarr4k.yaml /var/local/Gooby/Docker/components`
 
 # How to create new containers
 
