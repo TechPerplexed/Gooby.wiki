@@ -11,4 +11,3 @@
 ## Advanced
 * [Custom Containers](https://github.com/TechPerplexed/Gooby/wiki/Custom-Containers)
 * [Origin Certificate](https://github.com/TechPerplexed/Gooby/wiki/Origin-Certificate)
-* [MergerFS](https://github.com/TechPerplexed/Gooby/wiki/MergerFS)
