@@ -1,7 +1,7 @@
 ## Connecting to Plex
 Go to Settings -> Media Server -> Plex
 
-If you logged in with you Plex credentials you should be able to "Load Servers" after filling in "Username and Password" - Plex user and password that is.
+After filling in your Plex "Username and Password" you should be able to "Load Servers" 
 
 However, you **might** need to adjust the connection setting to enable OMBI to communicate with Plex, so here we go:
 
@@ -9,7 +9,7 @@ However, you **might** need to adjust the connection setting to enable OMBI to c
 * **Hostname or IP**: plex
 * **Port**: 32400
 * **Plex Authorization Token**: Should be filled in automatically when you use your Plex credentials, but ifyou encounter issues connecting to Plex, you can ensure that you've got the right token please follow this Plex Support guide: [Finding an authentication token](https://support.plex.tv/articles/204059436-finding-an-authentication-token-x-plex-token/)
-* **Machine Identifier**: Should be filled in automatically when you use your Plex credentials, but if you encounter issues connecting to Plex, go to your Plex web interface (https://plex.your-domain.com) and click Settings. In your browser URL you will be able to see the string like:
+* **Machine Identifier**: Should be filled in automatically when you use your Plex credentials, but if you encounter issues connecting to Plex, go to your Plex web interface (https://plex.your-domain.com) and click Settings. In your browser URL you will be able to see a URL string like:
 `/index.html#!/settings/server/r1mtgqwjhhqltlz1bsmbkenlmux16ehLbtteldqv/`. In this example the Machine identifier is: `r1mtgqwjhhqltlz1bsmbkenlmux16ehLbtteldqv`
 
 The rest should be simple. Load the libraries and "Submit" to save the server connection
