@@ -16,3 +16,4 @@
 
 ## Troubleshooting
 * [Fixing permissions](https://github.com/TechPerplexed/Gooby/wiki/Fixing-permissions)
+* [Missing Gooby folder](https://github.com/TechPerplexed/Gooby/wiki/Missing-Gooby-folder)
