@@ -13,3 +13,4 @@ Make sure you go through the set-up if you use the app.
 2. [Deluge](https://github.com/TechPerplexed/Gooby/wiki/Deluge)
 3. [Sonarr and Radarr](https://github.com/TechPerplexed/Gooby/wiki/Sonarr-and-Radarr)
 4. [OMBI](https://github.com/TechPerplexed/Gooby/wiki/OMBI)
+5. [Tautulli](https://github.com/TechPerplexed/Gooby/wiki/Tautulli)
