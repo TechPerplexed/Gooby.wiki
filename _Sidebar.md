@@ -14,5 +14,5 @@
 * [Custom Containers](https://github.com/TechPerplexed/Gooby/wiki/Custom-Containers)
 * [Origin Certificate](https://github.com/TechPerplexed/Gooby/wiki/Origin-Certificate)
 
-##Troubleshooting
+## Troubleshooting
 * [Fixing permissions](https://github.com/TechPerplexed/Gooby/wiki/Fixing-permissions)
