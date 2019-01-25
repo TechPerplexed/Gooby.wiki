@@ -15,5 +15,5 @@
 * [Upload Statistics](https://github.com/TechPerplexed/Gooby/wiki/Upload-Statistics)
 
 ## Troubleshooting
-* [Fixing permissions](https://github.com/TechPerplexed/Gooby/wiki/Fixing-permissions)
-* [Missing Gooby folder](https://github.com/TechPerplexed/Gooby/wiki/Missing-Gooby-folder)
+* [Fixing Permissions](https://github.com/TechPerplexed/Gooby/wiki/Fixing-permissions)
+* [Missing Gooby Folder](https://github.com/TechPerplexed/Gooby/wiki/Missing-Gooby-folder)
