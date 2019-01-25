@@ -24,9 +24,16 @@ sudo chmod 755 /bin/api*
 
 The following new commands now exist:
 
-`api` shows the amount of bandwidth and files copied in the last 24 hours
+```
+api
+```
+This shows the amount of bandwidth and files copied in the last 24 hours
 
 or
 
-`apicheck "last week"` (or any description of a past date).
+```
+apicheck "last week"
+```
+
+(or any description of a past date)
 In this example, it will show you how much you transferred from a week ago until now.
