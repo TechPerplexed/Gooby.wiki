@@ -4,10 +4,12 @@ As of Gooby v2.1.3, upload statistics are logged to review your uploads for any 
 
 In order for the statistics to show up correctly, you need to install Q-Text. Past the following lines:
 
-`cd /opt`
-`sudo wget https://github.com/harelba/packages-for-q/raw/master/deb/q-text-as-data_1.7.1-2_all.deb`
-`sudo dpkg -i q-text*`
-`cd ~`
+```
+cd /opt
+sudo wget https://github.com/harelba/packages-for-q/raw/master/deb/q-text-as-data_1.7.1-2_all.deb
+sudo dpkg -i q-text*
+cd ~
+```
 
 ## Create files
 
