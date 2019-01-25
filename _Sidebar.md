@@ -9,10 +9,10 @@
 * [OMBI](https://github.com/TechPerplexed/Gooby/wiki/OMBI)
 * [Tautulli](https://github.com/TechPerplexed/Gooby/wiki/Tautulli)
 
-
 ## Advanced
 * [Custom Containers](https://github.com/TechPerplexed/Gooby/wiki/Custom-Containers)
 * [Origin Certificate](https://github.com/TechPerplexed/Gooby/wiki/Origin-Certificate)
+* [Upload Statistics](https://github.com/TechPerplexed/Gooby/wiki/Upload-Statistics)
 
 ## Troubleshooting
 * [Fixing permissions](https://github.com/TechPerplexed/Gooby/wiki/Fixing-permissions)
