@@ -11,52 +11,22 @@ sudo dpkg -i q-text*
 cd ~
 ```
 
-## Create files
+## Copy files
 
-Next, create two files in your ~/bin folder:
+Next, copy two files in your ~/bin folder:
 
-`nano ~/bin/api`
-
-Paste the following:
-
-`#!/bin/bash`
-`apicheck "1 day ago"`
-
-Save with **Ctrl-O**, **Ctrl-X**. Make executable:
-
-`chmod +x ~/bin/api`
-
-Then create another file:
-
-`nano ~/bin/apicheck`
-
-Paste the following:
-
-`#!/bin/bash`
-`source /opt/Gooby/menus/variables.sh`
-`source $CONFIGS/Docker/.env`
-
-`x=$(date --date="${1}" '+%F %H:%M:%S')`
-
-`echo Since ${x}`
-`echo -n "Gigabytes:  "`
-`q -f "1=%4.4f" -d, "select sum(c4)/1024.0/1024/1024 as GB from ${LOGS}/api.log where c1>'$x' and c2='START'"`
-`echo -n "Files:      "`
-`q -d, "select sum(c3) as FILES from ${LOGS}/api.log where c1>'$x' and c2='START'"`
-
-Save with **Ctrl-O**, **Ctrl-X**. Make executable:
-
-`chmod +x ~/bin/apicheck`
+```
+sudo rsync -a /opt/Gooby/scripts/bin/api* /bin
+sudo chmod 755 /bin/api*
+```
 
 ## Check statistics
 
 The following new commands now exist:
 
-`api`
+`api` shows the amount of bandwidth and files copied in the last 24 hours
 
-`apicheck "last week"`
+or
 
-(or any description of a past date).  In this example, it will show you how much you transferred from a week ago until now.
-
-For API, it just shows you the amount of bandwidth and files copied in the last 24 hours
-For apicheck, you use it like "
+`apicheck "last week"` (or any description of a past date).
+In this example, it will show you how much you transferred from a week ago until now.
