@@ -1,8 +1,8 @@
-As of Gooby v2.1.3, upload statistics are logged to review your uploads for any time period. For now this is a manual feature, so if you need insight in your Google API usage, follow along.
+As of the upcoming Gooby v2.1.3, upload statistics are logged to review your uploads for any time period. For now this is a manual feature, so if you need insight in your Google API usage, follow along.
 
 ## Install Q-Text
 
-In order for the statistics to show up correctly, you need to install Q-Text. Past the following lines:
+In order for the statistics to show up correctly, you need to install Q-Text. Paste the following lines:
 
 ```
 cd /opt
