@@ -13,7 +13,7 @@ cd ~
 
 ## Copy files
 
-Next, copy two files in your ~/bin folder and make them executable:
+Next, copy two files to your /bin folder and make them executable:
 
 ```
 sudo rsync -a /opt/Gooby/scripts/bin/api* /bin
