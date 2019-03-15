@@ -9,8 +9,8 @@ Make sure to use this folder when you add new content or import existing content
 When adding an indexer to Sonarr/Radarr from Jackett you need to amend the Torznab url.
 You should change the beginning of the url as highlighted below:
 
-From: `https://jackett.your-domain.com`/api/v2.0/indexers/torrentleech/results/potato/
+From: `https://jackett.your-domain.com`/api/v2.0/indexers/**torrentleech**/results/potato/
 
-To: `http://jackett:9117`/api/v2.0/indexers/torrentleech/results/torznab/
+To: `http://jackett:9117`/api/v2.0/indexers/**torrentleech**/results/torznab/
 
-In this example the indexer is TorrentLeech and it would be different depending on the indexer you add.
+In this example the indexer is **TorrentLeech**. The above URL given by Jackett would be different depending on the indexer you add.
