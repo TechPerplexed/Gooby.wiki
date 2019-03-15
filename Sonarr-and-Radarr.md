@@ -13,4 +13,4 @@ From: `https://jackett.your-domain.com`/api/v2.0/indexers/**torrentleech**/resul
 
 To: `http://jackett:9117`/api/v2.0/indexers/**torrentleech**/results/torznab/
 
-In this example the indexer is **TorrentLeech**. The above URL given by Jackett would be different depending on the indexer you add.
+In this example the indexer is **TorrentLeech**. The above URL given by Jackett would be different depending on the indexer you add. Note that you should use http, not http**S** since this is internal network communication and Let's Encrypt would not work
