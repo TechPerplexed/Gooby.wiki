@@ -13,6 +13,7 @@
 * [Custom Containers](https://github.com/TechPerplexed/Gooby/wiki/Custom-Containers)
 * [Origin Certificate](https://github.com/TechPerplexed/Gooby/wiki/Origin-Certificate)
 * [Upload Statistics](https://github.com/TechPerplexed/Gooby/wiki/Upload-Statistics)
+* [Switching Proxy](https://github.com/TechPerplexed/Gooby/wiki/Switching-Proxy)
 
 ## Troubleshooting
 * [Fixing Permissions](https://github.com/TechPerplexed/Gooby/wiki/Fixing-permissions)
