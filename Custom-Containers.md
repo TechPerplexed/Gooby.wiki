@@ -2,7 +2,7 @@ Gooby may be useful to your basic needs, but then you might want to add a contai
 
 You will be surprised to learn that the heart of your entire installation consists of one file - yes, you read that correctly - one single file. That file is called docker-compose.yaml and can be found in your /var/local/Gooby/Docker folder.
 
-This one single file is made up with several components, each of which represents a container. You can find these components here: https://github.com/TechPerplexed/Gooby/tree/master/scripts/components
+This one single file is made up with several components, each of which represents a container. You can find these components here: https://github.com/TechPerplexed/Gooby/tree/master/scripts/nginx/
 
 # Ready made containers
 
@@ -10,15 +10,15 @@ Gooby offers a number of containers for self installation (they are not provided
 
 Lidarr:
 
-`rsync -a /opt/Gooby/scripts/components/54-lidarr.yaml /var/local/Gooby/Docker/components`
+`rsync -a /opt/Gooby/scripts/nginx/54-lidarr.yaml /var/local/Gooby/Docker/components`
 
 SABnzbd:
 
-`rsync -a /opt/Gooby/scripts/components/33-sabnzbd.yaml /var/local/Gooby/Docker/components`
+`rsync -a /opt/Gooby/scripts/nginx/33-sabnzbd.yaml /var/local/Gooby/Docker/components`
 
 Radarr4k:
 
-`rsync -a /opt/Gooby/scripts/components/51-radarr4k.yaml /var/local/Gooby/Docker/components`
+`rsync -a /opt/Gooby/scripts/nginx/51-radarr4k.yaml /var/local/Gooby/Docker/components`
 
 # How to create new containers
 
@@ -29,7 +29,7 @@ You can in fact add any container you want, provided the developers offers a Doc
 Let's start with an easy one - Radarr. I have had requests for a second version of Radarr to create a separate library for 4K movies. Although the container has been added an you can simply copy it using the method above, here is what thought process is involved in creating a custom container.
 
 Pick an existing component to study and adapt. Fortunately, there already is a component for Radarr available:
-https://github.com/TechPerplexed/Gooby/blob/master/scripts/components/50-radarr.yaml
+https://github.com/TechPerplexed/Gooby/blob/master/scripts/nginx/50-radarr.yaml
 
 Here are the changes you need to make:
 
