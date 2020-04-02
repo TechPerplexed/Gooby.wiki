@@ -86,7 +86,7 @@ If you wish, you can delete the three files in your home folder:
 Copy the file you just created to your Jellyfin installation:
 `cp origin.pfx /var/local/Gooby/Jellyfin`
 
-Under the Advanced Settings in Emby, scroll down to Public Port Number and set it to
+Under the Networking Settings in Jellyfin, scroll down to Public Port Number and set it to
 `80`
 
 Public https port number should be
