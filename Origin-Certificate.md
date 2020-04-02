@@ -2,7 +2,7 @@ For optimum security and application safety, you might consider creating an Orig
 
 ## CloudFlare
 
-I can't recommend CloudFlare enough, which is a free service to enhance your website. If you don't know how to set up Cloudflare, you can read the [CloudFlare support page](https://support.cloudflare.com) which will show how to set up CloudFlare for your domain.
+I can't recommend CloudFlare enough, which is a free service to enhance your website. If you don't use Cloudflare yet (and why don't you?) 😄 you can read the [CloudFlare support page](https://support.cloudflare.com) which will show how to set up CloudFlare for your domain.
 
 Once you are set up with CloudFlare, head over the crypto tab:
 
