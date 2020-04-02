@@ -59,7 +59,7 @@ Congratulations, Plex is now fully certified!
 ## Configuring Emby
 
 Copy the file you just created to your Emby installation:
-`cp origin.pfx /var/local/Gooby/Plex`
+`cp origin.pfx /var/local/Gooby/Emby`
 
 Under the Advanced Settings in Emby, scroll down to Public Port Number and set it to
 `80`
@@ -80,3 +80,21 @@ Make sure Secure connection mode is set to "Required for all remote connections.
 
 If you wish, you can delete the three files in your home folder:
 `rm cert.pem`, `rm private.key` and `rm origin.pfx`.
+
+## Configuring Jellyfin
+
+Copy the file you just created to your Jellyfin installation:
+`cp origin.pfx /var/local/Gooby/Jellyfin`
+
+Under the Advanced Settings in Emby, scroll down to Public Port Number and set it to
+`80`
+
+Public https port number should be
+`2053`
+
+Type your jellyfin.yourdomain in External domain,
+
+Custom ssl certificate path should point to
+`/config/origin.pfx`
+
+The rest of the instructions are identical to Emby.
