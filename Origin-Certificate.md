@@ -16,7 +16,7 @@ Leave all settings the default and click Next:
 
 Copy the complete content of the Origin Certificate field and paste this into a file in PuTTY that you name "cert.pem"
 
-`nano cert.pem`
+`nano cert.pem` - right click to paste.
 
 Save this file by typing Ctrl-O, Enter, Ctrl-X.
 
