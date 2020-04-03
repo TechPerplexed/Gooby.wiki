@@ -4,7 +4,7 @@ For optimum security and application safety, you might consider creating an Orig
 
 I can't recommend CloudFlare enough, which is a free service to enhance your website. If you don't use Cloudflare yet (and why don't you?) 😄 you can read the [CloudFlare support page](https://support.cloudflare.com) which will show how to set up CloudFlare for your domain.
 
-Once you are set up with CloudFlare, head over to the SSL/TLS tab, then click Origin server, and finally click Create Certificate:
+Once you are set up with CloudFlare, head over to the `SSL/TLS` tab, then click `Origin Server`, and finally click `Create Certificate`:
 
 ![Origin](https://1.bp.blogspot.com/-m3MliXAyCtQ/XodzT2pfDQI/AAAAAAAIaCI/6efBPA5J4WAdI-3Nhq4zrHTANhOJp9HHQCNcBGAsYHQ/s1600/Screenshot%2B2020-04-03%2B10.30.03.png)
 
