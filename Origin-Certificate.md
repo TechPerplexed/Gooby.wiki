@@ -52,6 +52,9 @@ Finally, enter plex.yourdomain in "Custom certificate domain".
 
 Congratulations, Plex is now fully certified!
 
+You can now delete the three files in your home folder:
+`rm cert.pem`, `rm private.key` and `rm origin.pfx`.
+
 ## Configuring Emby
 
 Copy the file you just created to your Emby installation:
@@ -74,7 +77,7 @@ Make sure Secure connection mode is set to "Required for all remote connections.
 
 ![Emby](https://2.bp.blogspot.com/-YlOq9KtTVCw/W9z7REbRchI/AAAAAAAIHTs/M0LUR9CBB5UPucIYC_kCUfckOWXQQ2ahgCLcBGAs/s1600/Screenshot%2B2018-11-02%2B18.34.13.png)
 
-If you wish, you can delete the three files in your home folder:
+You can now delete the three files in your home folder:
 `rm cert.pem`, `rm private.key` and `rm origin.pfx`.
 
 ## Configuring Jellyfin
