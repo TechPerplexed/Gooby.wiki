@@ -91,7 +91,7 @@ Under the Networking Settings in Jellyfin, scroll down to Public Port Number and
 Public https port number should be
 `2053`
 
-Type your jellyfin.yourdomain in External domain,
+Leave external domain empty,
 
 Custom ssl certificate path should point to
 `/config/origin.pfx`
